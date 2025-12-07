@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modrian Project</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+    .container{
+        background-color: black;
+        width: 720px;
+        height: 725px;
+        display: grid;
+        grid-template-columns: 150px 450px 100px ;
+        grid-template-rows: 200px 250px 100px 150px;
+        gap:9px;
+    }
+    .red{
+        background-color: red;
+        grid-column-start: 2;
+        grid-column-end: 4;
+        grid-row-start: 1;
+        grid-row-end: 3;
+    }
+    .orange{
+        background-color: orange;
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+    }
+    .blue{
+        background-color: darkblue;
+        grid-column: 1 / 2;
+        grid-row: 2 / 3;
+    }
+    .pink{
+        background-color: pink;
+        grid-column: 1 / 2;
+        grid-row: 3 / 5;
+    }
+    .yellow{
+        background-color: yellow;
+        grid-column: 2 / 3;
+        grid-row: 3 / 5;
+    }
+    .green{
+        background-color: green;
+        grid-column: 3 / 4;
+        grid-row: 3 / 4;
+    }
+    .purple
+    {
+        background-color: purple;
+        grid-area: 4 / 3 / 5 / 4;
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="red"></div>
+        <div class="orange"></div>
+        <div class="blue"></div>
+        <div class="pink"></div>
+        <div class="yellow"></div>
+        <div class="green"></div>
+        <div class="purple"></div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Float</title>
+    <style>
+        div{
+            display: inline-block;
+            width: 40%;
+        }
+        p{
+            font-size: 2em;
+        }
+        .cat{
+            background-color: aquamarine;
+            float: left;
+        }
+        .dog{
+            background-color: coral;
+            float: right;
+        }
+        footer{
+            text-align: center;
+            background-color: blueviolet;
+            color: white;
+            clear: both;
+        }
+        .cat > img{
+            float: right;
+        }
+        .dog > img{
+            float:left;
+        }
+    </style>
+</head>
+<body>
+    <div class="cat">
+        <h2>CSSCat</h2>
+        <img src="./Cat.jpg" alt="Cat image">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam expedita perferendis,
+         accusantium qui est harum laboriosam nostrum a itaque sapiente error, voluptas, soluta molestias.
+          Recusandae animi dicta ullam ipsam debitis.</p>
+    </div>
+    <div class="dog">
+        <h2>CSSDog</h2>
+        <img src="./dog.jpg" alt="Dog Image">
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam a quidem qui pariatur quis
+             libero quae voluptate similique assumenda maiores corporis quo, fugiat, aliquam perspiciatis 
+             velit! A cum dolor illum.</p>
+    </div>
+    <footer>Copyrights Ahmad Raza</footer>
+</body>
+</html>

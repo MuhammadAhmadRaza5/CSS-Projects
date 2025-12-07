@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Design Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <style>
+        body{
+            font-family: "Nunito", sans-serif;
+        }
+        h2{
+            color: rgb(218, 162, 48);
+            font-style: italic;
+            font-size: xx-large;
+        }
+        h1{
+            font-size: xx-large;
+            background-color: rgba(23, 124, 206,0.3);
+            width: 520px;
+            border-radius: 10px;
+        }
+        span{
+            color: darkblue;
+        }
+        img{
+            width: 340px;
+            height: 200px;
+        }
+        .beauty{
+            float:left;
+        }
+        .construction{
+            float: left;
+        }
+        h4{
+            clear: all;
+            position: relative;
+            left: 1000px;
+            top: 0px;
+            color: rgb(210, 144, 12);
+        }
+        #divide-one{
+            display: inline-block;
+            position: relative;
+        }
+        #further{
+            position: relative;
+            left: 30px;
+            top: 20px;
+        }
+        #divide-two{
+            display: inline-block;
+            position: relative;
+            top: 30px;
+        }
+        #again{
+            position: relative;
+            left:30px;
+            top: 20px;
+        }
+        @media (max-width:319px){
+            body{
+                font-size: x-large;
+            }
+            img{
+                width:200px;
+                height: 130px;
+            }
+            p{
+                font-size: medium;
+            }
+            h1{
+                width: 250px;
+            }
+            #further{
+                position: relative;
+                left: 15px;
+                top: 10px;
+            }
+            #again{
+                position: relative;
+                left: 15px;
+                top:10px;
+            }
+            h4{
+                clear: all;
+                position: relative;
+            left: 250px;
+            top: 0px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>dev.com</h2>
+    <h1>We are a <span>Creative</span> Design Agency</h1>
+    <div id="divide-one">
+        <img  class="beauty" src="./beauty.jpg" alt="Beautiful Scenery">
+        <div id="further">
+            <h3>Beauty</h3>
+        <p>We strive to create the most beautiful websites for all your needs. Working closely with you to design 
+            and develop on amazing websites for your business.
+        </p>
+        </div>
+    </div>
+    <div id="divide-two">
+        <img class="construction" src="./construction.jpg" alt="Construction site">
+        <div id="again">
+        <h3>Construction</h3>
+        <p>
+            Built by our team of professional developers, we ensure the most rigorous and modern websites.
+            Build from scratch using HTML and CSS. Only the best for you.
+        </p>
+    </div>
+    </div>
+     <h4>Ahmad Design Agency</h4>
+</body>
+</html>

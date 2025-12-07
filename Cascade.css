@@ -1,0 +1,17 @@
+.box{
+    background-color: blue;
+    padding: 10px;
+}
+p{
+    color:white;
+    margin:0;
+    padding:0;
+}
+#outer-box{
+    padding: 10px;
+    border: 10px solid purple;
+}
+.inner-box{
+    padding: 10px;
+    background-color: red;
+}
